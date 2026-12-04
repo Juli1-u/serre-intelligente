@@ -1,0 +1,18 @@
+build
+mx.scratch
+!.settings
+
+# Fichiers produits par la compilation
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.d
+
+# Reglages propres a chaque PC
+.vscode/
+.clangd
+Debug/
+Release/
+*.launch
